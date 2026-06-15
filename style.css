@@ -1,0 +1,158 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box}
+
+/* typography */
+html {
+
+/* ### Primary  */
+--red-: hsl(4, 100%, 67%);
+
+/* ### Neutral */
+
+--blue-800-: hsl(234, 29%, 20%);
+--blue-700-: hsl(235, 18%, 26%);
+---grey-: hsl(0, 0%,58%);
+--white-: hsl(0, 0%, 100%); 
+}
+
+@media screen and (min-width: 375px) {
+ body {
+    display: flex;
+    flex-direction: column;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    scroll-behavior: smooth;
+    background: var(--blue-800-);
+    align-items: center;
+ }
+
+ main {
+  border: 2px solid black;
+  border-radius: 20px;
+  background: white;
+  width: 370px;
+ }
+
+ .header-img,
+ .svg-mobile {
+    width: 370px;
+    height: 300px;
+ }
+
+ /* the beef content */
+
+ .article-content {
+  padding: 10px;
+ }
+
+ .article-content h1 {
+  font-weight: 700;
+
+ }
+ .article-content p {
+  font-size: 16px;
+  margin: 20px 0px 20px 0px;
+ }
+ ol {padding: 0px;}
+
+ .article-content li {
+  font-size: 16px;
+  list-style: none;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 10px;
+ }
+
+ .article-content li img {
+  margin-right: 10px;
+  padding-bottom: 10px;
+  }
+
+/* Form label and user input */
+ #newsletter {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+ }
+
+  #form-label {
+   font-weight: 700;
+  }
+
+  #name {
+   width: 300px;
+   height: 50px;
+   border-radius: 10px;
+   margin:10px 0px 10px 0px;
+   padding: 10px;
+  }
+ 
+ #btn-subscribe-mobile,
+ #leave-message {
+  width: 300px;
+  height: 50px;
+  background: var(--blue-800-);
+  color: var(--white-);
+  border-radius: 5px;
+  margin: 10px 0px 10px 0px;
+ }
+ 
+ .form-success {
+  position: absolute;
+  flex-direction: column;
+ }
+
+ .svg-tablet,
+ .svg-desktop {
+  display: none;
+ }
+
+ .svg-mobile {
+  display: block;
+ }
+}
+
+@media screen and (min-width: 768px) {
+ main {
+  width: 760px;
+  height: 500px;
+  display: flex;
+  flex-direction: row-reverse;
+  border:2px black solid;
+  border-radius: 20px;
+  padding: 20px;
+ }
+
+ .svg-mobile,
+ .svg-desktop {
+  display: none;
+ }
+
+ .svg-tablet {
+  display: block;
+ }
+
+ .header-img,
+ .svg-tablet {
+  width: 400px;
+  height: 500px;
+ }
+
+ .article-content p {
+  font-size: 15px;
+ }
+
+ .article-content li {
+  text-align: unset;
+  font-size: 15px;
+ }
+
+ .form-success {
+  width: 300px;
+ }
+
+}
