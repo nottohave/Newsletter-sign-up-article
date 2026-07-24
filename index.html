@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="./assets/images/favicon-32x32.png">
     <link rel="font" href="https://fonts.google.com/specimen/Roboto">
+    <link rel="stylesheet" href="./style.css">
     <title>News sign up Article | FM challenge</title>
 </head>
 <body>
@@ -28,10 +29,7 @@
             <li> <img src="./assets/images/icon-list.svg" alt="icon-list">And much more!</li>
             </ol>
             <section class="article-form">
-                <form
-                    onsubmit="handleSubmit(event)" 
-                    action="https://www.google.com" 
-                    id="form">
+                <form id="form" novalidate>
                     <label for="user input email address" id="form-label">User's email</label>
                     <input type="text" id="name" name="name" placeholder="email@company.com">
                     <span aria-live="polite" id="name-error"><span>
@@ -52,7 +50,6 @@
         </section>
     </main>
 
-<link rel="stylesheet" href="./style.css">
  <script src="./script.js"></script>
 </body>
 </html>
