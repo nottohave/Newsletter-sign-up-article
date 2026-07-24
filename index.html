@@ -14,67 +14,42 @@
      <a href="#blank"> Newsletter sign up exercise</a>
     </header>
     <main>
-    <section class="header-img">
-        <img class="svg-mobile" src="./assets/images/illustration-sign-up-mobile.svg" alt="The-sign-up-svg-mobile">
-        <img class="svg-tablet" src="./assets/images/illustration-sign-up-tablet.svg" alt="svg-illustration-tablet">
-        <img class="svg-desktop" src="./assets/images/illustration-sign-up-desktop.svg" alt="svg-illustration-desktop">
-    </section>
-    <section class="article-content">
-        <h1>Stay Updated!</h1>
-        <p>Join 60,000+ product managers receiving monthly updates on:</p>
-        <ol>
-         <li> <img src="./assets/images/icon-list.svg" alt="icon-list">Product discorvery and building what matters</li>   
-         <li> <img src="./assets/images/icon-list.svg" alt="icon-list">Measuring and ensure updates are a success</li>   
-         <li> <img src="./assets/images/icon-list.svg" alt="icon-list">And much more!</li>
-        </ol>
-        <section class="article-form">
-            <form
-                onsubmit="handleSubmit(event)" 
-                action="https://www.google.com" 
-                id="newsletter">
-                <label for="user input email address" id="form-label">User's email</label>
-                <input type="text" id="name" name="name" placeholder="email@company.com">
-                <span aria-live="polite" id="name-error"><span>
-                <button type="button" id="btn-subscribe-mobile" class="btn-subscribe-mobile">Subscribe to monthly newsletter</button>
-            </form> 
-
-            <section class="form-success">
-                <img src="./assets/images/icon-success.svg" alt="icon-success">
-                <h2>Thanks for subscribing!</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                Natus quis laudantium quae ipsum sed a alias perferendis <span id="user-input"></span>
-                dignissimos ratione adipisci atque ipsa soluta incidunt cumque magni, 
-                accusantium culpa. Aperiam, quibusdam!</p>
-
-                <button id="leave-message">Leave message</button>
-            </section>
-    
+        <section class="header-img">
+            <img class="svg-mobile" src="./assets/images/illustration-sign-up-mobile.svg" alt="The-sign-up-svg-mobile">
+            <img class="svg-tablet" src="./assets/images/illustration-sign-up-tablet.svg" alt="svg-illustration-tablet">
+            <img class="svg-desktop" src="./assets/images/illustration-sign-up-desktop.svg" alt="svg-illustration-desktop">
         </section>
+        <section class="article-content">
+            <h1>Stay Updated!</h1>
+            <p>Join 60,000+ product managers receiving monthly updates on:</p>
+            <ol>
+            <li> <img src="./assets/images/icon-list.svg" alt="icon-list">Product discorvery and building what matters</li>   
+            <li> <img src="./assets/images/icon-list.svg" alt="icon-list">Measuring and ensure updates are a success</li>   
+            <li> <img src="./assets/images/icon-list.svg" alt="icon-list">And much more!</li>
+            </ol>
+            <section class="article-form">
+                <form
+                    onsubmit="handleSubmit(event)" 
+                    action="https://www.google.com" 
+                    id="form">
+                    <label for="user input email address" id="form-label">User's email</label>
+                    <input type="text" id="name" name="name" placeholder="email@company.com">
+                    <span aria-live="polite" id="name-error"><span>
+                    <button type="button" id="btn-subscribe-mobile" class="btn-subscribe-mobile">Subscribe to monthly newsletter</button>
+                </form> 
 
-    </section>
-    <!-- <section class="article-form" display="none">
-        <form display="none"
-            onsubmit="handleSubmit(event)" 
-            action="https://www.google.com" 
-            id="newsletter">
-            <label for="user input email address" id="form-label">User's email</label>
-            <input type="text" id="name" name="name" placeholder="email@company.com">
-            <span aria-live="polite" id="name-error"><span>
-            <button type="button" id="btn-subscribe-mobile" class="btn-subscribe-mobile">Subscribe to monthly newsletter</button>
-    </form>  -->
+                <section class="form-success">
+                    <img src="./assets/images/icon-success.svg" alt="icon-success">
+                    <h2>Thanks for subscribing!</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Natus quis laudantium quae ipsum sed a alias perferendis <span id="user-input"></span>
+                    dignissimos ratione adipisci atque ipsa soluta incidunt cumque magni, 
+                    accusantium culpa. Aperiam, quibusdam!</p>
 
-    <!-- <section class="form-success" display="none">
-        <h2>Thanks for subscribing!</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-        Natus quis laudantium quae ipsum sed a alias perferendis <span id="user-input"></span>
-        dignissimos ratione adipisci atque ipsa soluta incidunt cumque magni, 
-        accusantium culpa. Aperiam, quibusdam!</p>
-
-        <button id="leave-message">Leave this page</button>
-    </section> -->
-    
-    </section>
-    
+                    <button id="leave-message">Leave message</button>
+                </section>
+            </section>
+        </section>
     </main>
 
 <link rel="stylesheet" href="./style.css">

@@ -153,6 +153,29 @@ html {
 
  .form-success {
   width: 300px;
+  display: none;
  }
 
+}
+@media screen and (min-width: 1440px) {
+ main {
+  width: 900px;
+  height: 700px;
+ }
+
+ .article-content {
+   padding: 100px;
+ }
+
+ .svg-mobile,
+ .svg-tablet {
+  display: none;
+ }
+
+ .header-img,
+ .svg-desktop {
+  width: 400px;
+  height: 700px;
+  display: block;
+ }
 }
