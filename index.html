@@ -7,11 +7,11 @@
     <link rel="font" href="https://fonts.google.com/specimen/Roboto">
     <link rel="stylesheet" href="./style.css">
     <title>News sign up Article | FM challenge</title>
+    <script defer src="./script.js"></script>
 </head>
 <body>
     <!-- mobile version -->
     <header>
-     <title>Newsletter sign up</title>
      <a href="#blank"> Newsletter sign up exercise</a>
     </header>
     <main>
@@ -29,9 +29,9 @@
             <li> <img src="./assets/images/icon-list.svg" alt="icon-list">And much more!</li>
             </ol>
             <section class="article-form">
-                <form id="form" novalidate>
+                <form id="form">
                     <label for="user input email address" id="form-label">User's email</label>
-                    <input type="text" id="name" name="name" placeholder="email@company.com">
+                    <input type="email" id="email" name="email" placeholder="email@company.com" required>
                     <span aria-live="polite" id="name-error"><span>
                     <button type="button" id="btn-subscribe-mobile" class="btn-subscribe-mobile">Subscribe to monthly newsletter</button>
                 </form> 
@@ -50,6 +50,6 @@
         </section>
     </main>
 
- <script src="./script.js"></script>
+ <!-- <script src="./script.js"></script> -->
 </body>
 </html>
