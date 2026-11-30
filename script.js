@@ -26,7 +26,6 @@ function regexValidate (email) {
 
 const handleSummit = (e) => {
     e.preventDefault(e);
-    form_success.style.display = 'flex'
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
 
@@ -34,6 +33,7 @@ const handleSummit = (e) => {
 
     console.log(regexValidate(data_value))
     if (regexValidate(data_value)) {
+        form_success.style.display = 'flex';
         console.log("Valid Email");
         header_img.style.display = "none";
         article_content.style.display = "none";
