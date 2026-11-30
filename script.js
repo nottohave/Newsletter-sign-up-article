@@ -4,7 +4,7 @@ const article_content = document.querySelector(".article-content");
 const dismiss_message = document.querySelector("#leave-message");
 const form_success = document.querySelector(".form-success");
 
-console.log("this is form test to get user data");
+// console.log("this is form test to get user data");
 form_success.style.display = 'none'
 
 dismiss_message.addEventListener("click", ()=> {
