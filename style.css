@@ -92,6 +92,14 @@ html {
    margin:10px 0px 10px 0px;
    padding: 10px;
   }
+
+  .incorrect {
+   background-color: var(---grey-)
+   color: var(--red-);
+   border: 2px solid var(--red-);
+  }
+
+  .error-message {color: var(--red-)}
  
  #btn-subscribe-mobile,
  #leave-message {
