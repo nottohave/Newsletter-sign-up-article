@@ -14,7 +14,8 @@ error_message.style.display = 'none';
 dismiss_message.addEventListener("click", ()=> {
     header_img.style.display = 'flex';
     article_content.style.display = 'flex';
-    form_success.style.display = 'none'
+    form_success.style.display = 'none';
+    window.location.reload();
 })
 
 function regexValidate (email) {
