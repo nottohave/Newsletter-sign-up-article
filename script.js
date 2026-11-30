@@ -3,9 +3,12 @@ const header_img = document.querySelector(".header-img");
 const article_content = document.querySelector(".article-content");
 const dismiss_message = document.querySelector("#leave-message");
 const form_success = document.querySelector(".form-success");
+const emailInput = document.querySelector("#email");
+const error_message = document.querySelector(".error-message");
 
-// console.log("this is form test to get user data");
-form_success.style.display = 'none'
+form_success.style.display = 'none';
+error_message.style.display = 'none'
+
 
 dismiss_message.addEventListener("click", ()=> {
     header_img.style.display = 'flex';
@@ -16,7 +19,6 @@ dismiss_message.addEventListener("click", ()=> {
 function regexValidate (email) {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     const string = emailRegex.test(email.trim());
-    console.log(string);
     return string
 }
 
@@ -26,17 +28,19 @@ const handleSummit = (e) => {
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
 
-    console.log(data.email);
     const data_value = data.email
 
     console.log(regexValidate(data_value))
     if (regexValidate(data_value)) {
-        console.log("Valid Email")
-        header_img.style.display = "none"
-        article_content.style.display = "none"
+        console.log("Valid Email");
+        header_img.style.display = "none";
+        article_content.style.display = "none";
         
     } else {
-        console.log("Invalid email")
+        console.log("Invalid email");
+        form_success.style.display = 'none';
+        emailInput.classList.add('incorrect');
+        error_message.style.display = 'block';
     }
 
 }
